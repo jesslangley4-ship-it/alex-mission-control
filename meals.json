@@ -1,39 +1,4 @@
 {
- "2026-11-27": {
-  "meal": "Veggie bean & sweet potato chilli (double batch)",
-  "note": "Gymnastics 9:30am & swimming 1:30pm today, evening's free — good day to batch-cook extra for Monday's parents' evening",
-  "kind": "veg",
-  "method": "hob",
-  "time": "15 min prep · 30 min simmer",
-  "recipe": {
-   "ingredients": [
-    "2 tbsp olive oil",
-    "2 onions, chopped",
-    "3 garlic cloves, crushed",
-    "2 red peppers, sliced",
-    "2 sweet potatoes, peeled and cut into small cubes",
-    "2 tsp ground cumin",
-    "1 tsp smoked paprika",
-    "1/2-1 tsp chilli flakes (to taste)",
-    "4 x 400g tins kidney beans, drained",
-    "2 x 400g tins black beans, drained",
-    "4 x 400g tins chopped tomatoes",
-    "2 tbsp tomato purée",
-    "450g rice, to serve",
-    "Grated cheese & soured cream, to serve (optional)"
-   ],
-   "serves": "4 hearty tonight + 4 hearty for Monday",
-   "steps": [
-    "Soften the onions and peppers in the oil in a large pan for 8 minutes.",
-    "Add the garlic, cumin and paprika and cook for 1 minute.",
-    "Stir in the sweet potato, beans, chopped tomatoes and tomato purée. Season, cover and simmer for 30 minutes, stirring now and then, until thick and the sweet potato is tender.",
-    "Take out Mathilda's portion, plus 4 portions to cool for Monday, before stirring the chilli flakes through the rest.",
-    "Cook the rice for 15 minutes before serving. Serve tonight's chilli over rice with cheese and soured cream if using.",
-    "Cool Monday's 4 portions within an hour, then cover and keep in the fridge (no need to freeze for just 3 days)."
-   ],
-   "tip": "Mathilda: take hers out before the chilli flakes go in. The sweet potato bulks it out so the Monday portions are properly filling."
-  }
- },
  "2026-11-28": {
   "meal": "Eating out",
   "note": "Sarah's engagement party 6-7pm — tea out tonight, no cooking. Alex back from CYCLONE and onto Christmas leave.",
@@ -42,39 +7,39 @@
   "time": "No cooking"
  },
  "2026-11-29": {
-  "meal": "Slow-cooker beef & root veg stew with mash & greens",
-  "note": "This week's one meat night, and Alex's first Sunday home. Francis's hockey fixture today (time still TBC) — slow cooker on by 9am so tea's ready whenever you're back",
+  "meal": "Slow-cooker beef, potato & root veg stew with greens",
+  "note": "This week's one meat night, and Alex's first Sunday home. Francis's hockey fixture today (time still TBC) — 5 hours on HIGH, so count back from when you want to eat",
   "kind": "meat",
   "method": "slow-cooker",
-  "time": "20 min prep · 7-8 hr low",
+  "time": "20 min prep · 5 hr high",
   "recipe": {
    "ingredients": [
     "800g lean diced braising beef",
     "2 tbsp plain flour",
     "1 tbsp olive oil",
     "2 onions, chopped",
+    "900g potatoes, peeled and cut into large chunks",
     "4 carrots, cut into chunks",
     "1/2 swede, cut into chunks",
     "2 celery sticks, sliced",
     "2 garlic cloves, crushed",
     "2 tbsp tomato purée",
     "1 tbsp Worcestershire sauce",
-    "600ml beef stock (low-salt)",
+    "700ml beef stock (low-salt)",
     "2 bay leaves & 1 tsp dried thyme",
-    "1.2kg potatoes, for mash",
-    "1 Savoy cabbage or bag of greens"
+    "1 Savoy cabbage or bag of greens",
+    "Crusty bread rolls, to serve (optional)"
    ],
    "serves": "4 hearty portions (2 adults, 2 kids)",
    "steps": [
-    "Toss the beef in the flour. Brown it in the oil in a hot pan for 5 minutes (skip this if you're short on time — it still works).",
-    "Put the onions, carrots, swede, celery and garlic in the slow cooker and sit the beef on top.",
-    "Mix the tomato purée and Worcestershire into the stock, pour over, and add the bay and thyme.",
-    "Cover and cook on low for 7-8 hours until the beef falls apart.",
-    "Boil the potatoes for 15 minutes, drain and mash with a little butter and milk.",
+    "Toss the beef in the flour. Brown it in the oil in a hot pan for 5 minutes (skip if short on time).",
+    "Put the potatoes, onions, carrots, swede, celery and garlic in the slow cooker and sit the beef on top.",
+    "Mix the tomato purée and Worcestershire into the stock, pour over so everything's just covered, and add the bay and thyme.",
+    "Cover and cook on HIGH for 5 hours, until the beef is tender and the potatoes are soft.",
     "Shred the cabbage and boil or steam for 4-5 minutes.",
-    "Serve the stew over the mash with the greens alongside."
+    "Serve the stew in bowls with the greens, and bread rolls for mopping up."
    ],
-   "tip": "Mathilda: shred her beef small and mash in a few carrots. Any leftovers freeze well (cooked and cooled first)."
+   "tip": "Cut the potatoes and veg into big even chunks so they don't go to mush. Mathilda: shred her beef small and mash her potatoes and carrots into the gravy."
   }
  },
  "2026-11-30": {
