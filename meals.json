@@ -1,28 +1,4 @@
 {
- "2026-12-01": {
-  "meal": "Air-fryer frozen fishcakes with mash & peas",
-  "note": "Hull hockey training 6-7pm (Hymers College) plus travel — air fryer gets tea done fast either side",
-  "kind": "fish",
-  "method": "air-fryer",
-  "time": "5 min prep · 15 min cook",
-  "recipe": {
-   "ingredients": [
-    "10 frozen fishcakes (3 each for the grown-ups)",
-    "900g potatoes for mash, or 5 microwave pouches",
-    "300g frozen peas",
-    "198g tin sweetcorn",
-    "Butter & milk, for the mash (if making fresh)"
-   ],
-   "serves": "4 hearty (2 adults, 2 kids)",
-   "steps": [
-    "Air fry the fishcakes at 190°C for 12-15 minutes, turning halfway, until golden and piping hot all the way through (check the pack for exact timing; do two batches if they don't fit).",
-    "If making fresh mash, boil chunked potatoes for 15 minutes, drain, then mash with butter and a splash of milk.",
-    "Cook the peas and sweetcorn in a pan of boiling water for 4-5 minutes, or microwave.",
-    "Drain and serve everything together."
-   ],
-   "tip": "Mathilda: cut hers into pieces and check it's piping hot through the middle before serving."
-  }
- },
  "2026-12-02": {
   "meal": "Air-fryer halloumi & veg wraps with sweet potato wedges",
   "note": "Hockey Academy Night 6:15-7:45pm (The Lindum) — a new one to try, ready in 20 minutes either side of the run",
@@ -93,5 +69,176 @@
   "meal": "Air-fryer peri-peri cod with sweet potato wedges & corn",
   "note": "",
   "kind": "fish"
+ },
+ "2026-12-05": {
+  "meal": "Slow-cooker gammon with parsley sauce, mash & peas",
+  "note": "This week's one meat night. Hockey open session 9:15am, then the away match at Rotherham (KO still TBC) plus Frank James & Alfie's party 2-4:45pm — slow cooker on by 9am before you head out so tea's ready whenever you're all back.",
+  "kind": "meat",
+  "method": "slow-cooker",
+  "time": "10 min prep · 5-6 hr low",
+  "recipe": {
+   "ingredients": [
+    "1kg unsmoked gammon joint",
+    "1 onion, halved",
+    "2 bay leaves",
+    "500ml water or weak chicken stock",
+    "25g butter",
+    "25g plain flour",
+    "300ml milk",
+    "2 tbsp fresh parsley, chopped (or 1 tbsp dried)",
+    "Potatoes, for mash",
+    "300g frozen peas"
+   ],
+   "serves": "4 (2 adults, 2 kids)",
+   "steps": [
+    "Put the gammon, onion and bay leaves in the slow cooker and pour over the water or stock.",
+    "Cover and cook on low for 5-6 hours, until the gammon is tender and shreds easily.",
+    "Lift out the gammon, rest for 5 minutes, then slice or shred, discarding any string and excess fat.",
+    "For the sauce, melt the butter in a pan, stir in the flour for 1 minute, then gradually whisk in the milk. Simmer for 3-4 minutes until thickened, then stir in the parsley.",
+    "Boil and mash the potatoes. Cook the peas for 4-5 minutes.",
+    "Serve the gammon with mash, peas and parsley sauce."
+   ],
+   "tip": "On by 9am before you leave for the open session. Mathilda: rinse her portion briefly if the gammon's salty, and go light on the sauce."
+  }
+ },
+ "2026-12-06": {
+  "meal": "Butternut squash, chickpea & spinach curry",
+  "note": "Humber County hockey tournament 10am-12pm (finish time still TBC) — free for the rest of the day, so a good one to batch-cook extra for Tuesday's Hull hockey training night.",
+  "kind": "veg",
+  "method": "hob",
+  "time": "15 min prep · 30 min cook",
+  "recipe": {
+   "ingredients": [
+    "1 butternut squash (about 900g), peeled and diced",
+    "1 tbsp vegetable oil",
+    "1 onion, chopped",
+    "2 garlic cloves, crushed",
+    "1 tsp fresh ginger, grated",
+    "2 tsp mild curry powder",
+    "1 tsp ground cumin",
+    "2 x 400g tins chickpeas, drained",
+    "400g tin chopped tomatoes",
+    "400ml tin coconut milk",
+    "200g spinach",
+    "300g basmati rice, to serve"
+   ],
+   "serves": "4 tonight + 4 portions for Tuesday",
+   "steps": [
+    "Soften the onion in the oil for 5 minutes. Add the garlic, ginger, curry powder and cumin and cook for 1 minute.",
+    "Add the squash, chickpeas and chopped tomatoes. Simmer for 20-25 minutes, stirring now and then, until the squash is tender.",
+    "Take out Mathilda's portion and 4 portions to cool for Tuesday before adding the coconut milk.",
+    "Stir the coconut milk into the rest and simmer for 5 minutes, then stir in the spinach until wilted.",
+    "Cook the rice and serve with the curry.",
+    "Cool Tuesday's 4 portions within an hour, cover and keep in the fridge (no need to freeze)."
+   ],
+   "tip": "Mathilda: keep hers mild and mash the squash a little finer."
+  }
+ },
+ "2026-12-07": {
+  "meal": "Creamy salmon & pea pasta",
+  "note": "Free evening, nothing on for tea.",
+  "kind": "fish",
+  "method": "hob",
+  "time": "10 min prep · 15 min cook",
+  "recipe": {
+   "ingredients": [
+    "350g pasta (penne or fusilli)",
+    "2 salmon fillets, skin removed",
+    "1 tbsp olive oil",
+    "1 leek, sliced",
+    "200g frozen peas",
+    "150ml crème fraîche",
+    "Zest of 1 lemon, plus a squeeze of juice",
+    "Parmesan or vegetarian hard cheese, to serve"
+   ],
+   "serves": "4 (2 adults, 2 kids)",
+   "steps": [
+    "Cook the pasta according to the pack instructions, then drain, saving a mugful of the water.",
+    "Season the salmon and pan-fry for 3-4 minutes each side until just cooked through, then flake into chunks.",
+    "In a separate pan, soften the leek in the oil for 5 minutes.",
+    "Add the peas and a splash of the pasta water, and cook for 2-3 minutes.",
+    "Stir in the crème fraîche and lemon zest, and warm through. Take out Mathilda's portion of sauce now if she's sensitive to lemon.",
+    "Add a squeeze of lemon juice to the rest, then toss the pasta through the sauce with the flaked salmon.",
+    "Serve with a sprinkle of cheese."
+   ],
+   "tip": "Mathilda: flake her salmon extra small and check carefully for bones."
+  }
+ },
+ "2026-12-08": {
+  "meal": "Reheat: Sunday's butternut squash, chickpea & spinach curry with rice",
+  "note": "Hull hockey training 6-7pm (Hymers College) plus travel — tea ready for whoever's not driving, kept warm for the rest.",
+  "kind": "veg",
+  "method": "reheat",
+  "time": "5 min prep · 10 min",
+  "recipe": {
+   "ingredients": [
+    "4 portions of Sunday's butternut squash curry (from the fridge)",
+    "300g rice"
+   ],
+   "serves": "4",
+   "steps": [
+    "Tip the curry into a pan with a splash of water.",
+    "Heat gently, stirring, until bubbling and piping hot all the way through (about 8-10 minutes). Or microwave in a covered bowl for 4-5 minutes, stirring halfway.",
+    "Cook the rice while the curry heats.",
+    "Serve straightaway."
+   ],
+   "tip": "Only reheat it once, and check it's piping hot all the way through before serving. Anyone back late from training can have theirs microwaved separately."
+  }
+ },
+ "2026-12-09": {
+  "meal": "Fish finger pitta pockets with slaw",
+  "note": "Hockey Academy Night 6:15-7:45pm (The Lindum) — air fryer gets tea done fast either side of the run.",
+  "kind": "fish",
+  "method": "air-fryer",
+  "time": "10 min prep · 10 min cook",
+  "recipe": {
+   "ingredients": [
+    "12 fish fingers",
+    "4 wholemeal pitta breads",
+    "1/4 white or red cabbage, finely shredded",
+    "1 carrot, grated",
+    "3 tbsp mayonnaise",
+    "1 tsp lemon juice",
+    "A few lettuce leaves",
+    "Ketchup or tartare sauce, to serve"
+   ],
+   "serves": "4 (2 adults, 2 kids)",
+   "steps": [
+    "Air fry the fish fingers at 180°C for 10 minutes, turning halfway, until golden and piping hot.",
+    "While they cook, mix the cabbage and carrot with the mayonnaise and lemon juice to make the slaw. Season.",
+    "Warm the pittas briefly and split them open.",
+    "Fill each pitta with lettuce, 3 fish fingers and a spoonful of slaw.",
+    "Serve with ketchup or tartare sauce on the side."
+   ],
+   "tip": "Mathilda: fish fingers and pitta plain, slaw on the side so she can dip or avoid it. Cut her pitta into fingers."
+  }
+ },
+ "2026-12-10": {
+  "meal": "Creamy mushroom & leek risotto",
+  "note": "Free evening, nothing on for tea — a relaxed one to round off the week.",
+  "kind": "veg",
+  "method": "hob",
+  "time": "10 min prep · 30 min cook",
+  "recipe": {
+   "ingredients": [
+    "1 tbsp olive oil + knob of butter",
+    "2 leeks, washed and sliced",
+    "250g mushrooms, sliced",
+    "2 garlic cloves, crushed",
+    "300g risotto rice",
+    "1.2 litres hot veg stock",
+    "50g parmesan or vegetarian hard cheese, grated",
+    "2 tbsp crème fraîche (optional)"
+   ],
+   "serves": "4 (2 adults, 2 kids)",
+   "steps": [
+    "Soften the leeks in the oil and butter for 5 minutes. Add the mushrooms and garlic and cook for 5 more.",
+    "Stir in the rice for 1 minute until coated.",
+    "Add the stock a ladle at a time, stirring, letting each one soak in before the next. It takes about 20 minutes.",
+    "When the rice is tender but still has a little bite, take it off the heat.",
+    "Stir in the cheese and crème fraîche, season, cover and rest for 2 minutes before serving."
+   ],
+   "tip": "Oven shortcut: after step 2, add all the stock, cover and bake at 180°C for 25 minutes, then stir in the cheese."
+  }
  }
 }

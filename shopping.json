@@ -1,7 +1,67 @@
 [
  {
   "cat": "Veg",
-  "name": "Lemon (1)"
+  "name": "Onions (2)"
+ },
+ {
+  "cat": "Veg",
+  "name": "Garlic (4 cloves)"
+ },
+ {
+  "cat": "Veg",
+  "name": "Leeks (3)"
+ },
+ {
+  "cat": "Veg",
+  "name": "Lemons (2)"
+ },
+ {
+  "cat": "Veg",
+  "name": "Fresh ginger (1 piece)"
+ },
+ {
+  "cat": "Veg",
+  "name": "Fresh parsley (1 pack)"
+ },
+ {
+  "cat": "Veg",
+  "name": "Spinach (1 bag)"
+ },
+ {
+  "cat": "Veg",
+  "name": "Butternut squash (1, approx 900g)"
+ },
+ {
+  "cat": "Veg",
+  "name": "Cabbage, 1/4 white or red (1)"
+ },
+ {
+  "cat": "Veg",
+  "name": "Carrot (1)"
+ },
+ {
+  "cat": "Veg",
+  "name": "Lettuce leaves (1 bag)"
+ },
+ {
+  "cat": "Veg",
+  "name": "Mushrooms (250g)"
+ },
+ {
+  "cat": "Veg",
+  "name": "Potatoes, for mash (1kg)"
+ },
+ {
+  "cat": "Fish/meat",
+  "name": "Unsmoked gammon joint (1kg)"
+ },
+ {
+  "cat": "Fish/meat",
+  "name": "Salmon fillets (2)"
+ },
+ {
+  "cat": "Fish/meat",
+  "name": "Fish fingers (12)"
  },
  {
   "cat": "Dairy",
@@ -9,15 +69,43 @@
  },
  {
   "cat": "Dairy",
-  "name": "Oat milk"
+  "name": "Milk (if low)"
  },
  {
   "cat": "Dairy",
-  "name": "Halloumi (2 x 225g blocks)"
+  "name": "Crème fraîche (1 tub)"
  },
  {
   "cat": "Cupboard",
-  "name": "Couscous (350g)"
+  "name": "Chickpeas (2 x 400g tins)"
+ },
+ {
+  "cat": "Cupboard",
+  "name": "Chopped tomatoes (400g tin)"
+ },
+ {
+  "cat": "Cupboard",
+  "name": "Coconut milk (400ml tin)"
+ },
+ {
+  "cat": "Cupboard",
+  "name": "Rice (600g)"
+ },
+ {
+  "cat": "Cupboard",
+  "name": "Risotto rice (300g)"
+ },
+ {
+  "cat": "Cupboard",
+  "name": "Pasta (350g)"
+ },
+ {
+  "cat": "Other",
+  "name": "Pitta breads (4 wholemeal)"
+ },
+ {
+  "cat": "Dairy",
+  "name": "Oat milk"
  },
  {
   "cat": "Other",
