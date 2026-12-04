@@ -783,16 +783,28 @@ var RecipeKit = (function(){
      so this is filled in by whoever refreshes the snapshot each night —
      null/empty means "nothing unusual, ordinary day". ---- */
   var SNAPSHOT = {
-    "updatedISO": "2026-12-03T06:07:40.291Z",
-    "forDate": "2026-12-03",
+    "updatedISO": "2026-12-04T06:07:02.491Z",
+    "forDate": "2026-12-04",
     "alexStatus": "leave",
     "alexToday": [],
     "alexTomorrow": [],
     "mumUnusual": null,
     "francisToday": [],
-    "francisTomorrow": [],
-    "mathildaToday": [],
-    "mathildaTomorrow": [
+    "francisTomorrow": [
+        {
+            "time": null,
+            "title": "Francis: Lindum Hockey vs Rotherham (Away) — time TBC",
+            "loc": "Sheffield Hallam University Sports Park, S9 1UA",
+            "allDay": true
+        },
+        {
+            "time": "09:15",
+            "title": "Francis - Hockey U10/U12 Open Session",
+            "loc": "The Lindum",
+            "allDay": false
+        }
+    ],
+    "mathildaToday": [
         {
             "time": "09:30",
             "title": "Gymnastics",
@@ -805,7 +817,8 @@ var RecipeKit = (function(){
             "loc": "Emmerson Pool Hire",
             "allDay": false
         }
-    ]
+    ],
+    "mathildaTomorrow": []
 };
 
   /* ---- Meal plan — mirror of the Tea Planner (the family's source of truth).
@@ -813,40 +826,6 @@ var RecipeKit = (function(){
          writes from the planner, recipes included.
          Any date not in this map shows "Nothing planned yet". ---- */
   var WEEK_MEAL_PLAN = {
-    "2026-12-02": {
-      "meal": "Air-fryer halloumi & veg wraps with sweet potato wedges",
-      "note": "Hockey Academy Night 6:15-7:45pm (The Lindum) — a new one to try, ready in 20 minutes either side of the run",
-      "kind": "veg",
-      "method": "air-fryer",
-      "time": "10 min prep · 25 min cook",
-      "recipe": {
-        "ingredients": [
-          "2 sweet potatoes, cut into wedges",
-          "2 x 225g blocks halloumi, cut into thick strips",
-          "2 peppers, sliced",
-          "1 courgette, sliced",
-          "400g tin chickpeas, drained and patted dry",
-          "2 tbsp olive oil",
-          "1 tsp dried oregano",
-          "6 large flatbreads or wraps",
-          "250g Greek yoghurt",
-          "1/4 cucumber, grated and squeezed dry",
-          "1 garlic clove, crushed",
-          "Squeeze of lemon",
-          "Handful salad leaves"
-        ],
-        "serves": "4 hearty (2 adults, 2 kids)",
-        "steps": [
-          "Heat the air fryer to 200°C. Toss the sweet potato wedges in 1/2 tbsp oil and air fry for 18-20 minutes, shaking halfway. Keep warm.",
-          "Toss the peppers, courgette and chickpeas in 1/2 tbsp oil with the oregano and air fry for 8 minutes.",
-          "Add the halloumi strips brushed with the rest of the oil and cook for a further 6-8 minutes, turning halfway, until golden.",
-          "Meanwhile mix the yoghurt, cucumber, garlic and a squeeze of lemon for the tzatziki. Season.",
-          "Warm the flatbreads for the last minute.",
-          "Fill the wraps with salad, veg, chickpeas and halloumi, spoon over the tzatziki, and serve the wedges alongside."
-        ],
-        "tip": "Mathilda: plain halloumi, veg and a few wedges with a little plain yoghurt, no garlic. Grown-ups get two wraps each."
-      }
-    },
     "2026-12-03": {
       "meal": "Mediterranean baked cod with tomatoes, chickpeas & couscous",
       "note": "Free evening — a new one to try to round off the week",
