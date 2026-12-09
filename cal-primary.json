@@ -13,6 +13,17 @@
    "status": "confirmed",
    "location": "The Lindum",
    "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Francis: Christmas Jumper Day",
+   "start": {
+    "date": "2026-12-10"
+   },
+   "end": {
+    "date": "2026-12-11"
+   },
+   "status": "confirmed",
+   "eventType": "DEFAULT"
   }
  ]
 }

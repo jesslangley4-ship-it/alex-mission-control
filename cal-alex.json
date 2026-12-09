@@ -13,18 +13,14 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Yeti Remap",
+   "summary": "Holy Mountain",
    "start": {
-    "dateTime": "2026-12-08T10:00:00Z",
-    "timeZone": "Europe/London"
+    "date": "2026-12-10"
    },
    "end": {
-    "dateTime": "2026-12-08T11:00:00Z",
-    "timeZone": "Europe/London"
+    "date": "2026-12-11"
    },
    "status": "confirmed",
-   "colorId": "11",
-   "location": "West Yorkshire Tuning",
    "eventType": "DEFAULT"
   }
  ]
