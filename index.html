@@ -783,11 +783,10 @@ var RecipeKit = (function(){
      so this is filled in by whoever refreshes the snapshot each night —
      null/empty means "nothing unusual, ordinary day". ---- */
   var SNAPSHOT = {
-    "updatedISO": "2026-12-09T06:07:23.259Z",
-    "forDate": "2026-12-09",
+    "updatedISO": "2026-12-10T06:06:56.029Z",
+    "forDate": "2026-12-10",
     "alexStatus": "leave",
-    "alexToday": [],
-    "alexTomorrow": [
+    "alexToday": [
         {
             "time": null,
             "title": "Holy Mountain",
@@ -795,18 +794,25 @@ var RecipeKit = (function(){
             "allDay": true
         }
     ],
+    "alexTomorrow": [],
     "mumUnusual": null,
-    "francisToday": [
-        {
-            "time": "18:15",
-            "title": "Francis - Hockey Academy Night (U10/U12)",
-            "loc": "The Lindum",
-            "allDay": false
-        }
-    ],
+    "francisToday": [],
     "francisTomorrow": [],
     "mathildaToday": [],
-    "mathildaTomorrow": []
+    "mathildaTomorrow": [
+        {
+            "time": "09:30",
+            "title": "Gymnastics",
+            "loc": "Allegro Gymnastics Academy",
+            "allDay": false
+        },
+        {
+            "time": "13:30",
+            "title": "Swimming",
+            "loc": "Emmerson Pool Hire",
+            "allDay": false
+        }
+    ]
 };
 
   /* ---- Meal plan — mirror of the Tea Planner (the family's source of truth).
@@ -814,27 +820,6 @@ var RecipeKit = (function(){
          writes from the planner, recipes included.
          Any date not in this map shows "Nothing planned yet". ---- */
   var WEEK_MEAL_PLAN = {
-    "2026-12-08": {
-      "meal": "Reheat: Sunday's butternut squash, chickpea & spinach curry with rice",
-      "note": "Hull hockey training 6-7pm (Hymers College) plus travel — tea ready for whoever's not driving, kept warm for the rest.",
-      "kind": "veg",
-      "method": "reheat",
-      "time": "5 min prep · 10 min",
-      "recipe": {
-        "ingredients": [
-          "4 portions of Sunday's butternut squash curry (from the fridge)",
-          "300g rice"
-        ],
-        "serves": "4",
-        "steps": [
-          "Tip the curry into a pan with a splash of water.",
-          "Heat gently, stirring, until bubbling and piping hot all the way through (about 8-10 minutes). Or microwave in a covered bowl for 4-5 minutes, stirring halfway.",
-          "Cook the rice while the curry heats.",
-          "Serve straightaway."
-        ],
-        "tip": "Only reheat it once, and check it's piping hot all the way through before serving. Anyone back late from training can have theirs microwaved separately."
-      }
-    },
     "2026-12-09": {
       "meal": "Fish finger pitta pockets with slaw",
       "note": "Hockey Academy Night 6:15-7:45pm (The Lindum) — air fryer gets tea done fast either side of the run.",
@@ -890,6 +875,206 @@ var RecipeKit = (function(){
         ],
         "tip": "Oven shortcut: after step 2, add all the stock, cover and bake at 180°C for 25 minutes, then stir in the cheese."
       }
+    },
+    "2026-12-11": {
+      "meal": "Honey mustard salmon traybake with roasted potatoes & broccoli",
+      "note": "Gymnastics 9:30am & swimming 1:30pm earlier today — evening's free, a new one to try.",
+      "kind": "fish",
+      "method": "oven",
+      "time": "10 min prep · 30 min oven",
+      "recipe": {
+        "ingredients": [
+          "4 salmon fillets",
+          "600g baby potatoes, halved",
+          "1 head broccoli, cut into florets",
+          "1 tbsp olive oil",
+          "1 tbsp wholegrain mustard",
+          "1 tbsp honey",
+          "1 lemon",
+          "Salt and pepper"
+        ],
+        "serves": "4 (2 adults, 2 kids)",
+        "steps": [
+          "Heat the oven to 200°C (180°C fan). Toss the potatoes in half the oil and a pinch of salt, spread on a large tray and roast for 15 minutes.",
+          "Mix the honey, mustard and a squeeze of lemon juice in a small bowl.",
+          "Push the potatoes to one side, add the salmon fillets skin-side down, and brush the tops with the honey mustard mix (leave one fillet plain for Mathilda).",
+          "Roast for a further 12-15 minutes, until the salmon flakes easily and the potatoes are tender and golden.",
+          "Steam or boil the broccoli for the last 4-5 minutes.",
+          "Serve the salmon and potatoes with the broccoli and lemon wedges."
+        ],
+        "tip": "Mathilda: keep her salmon plain with no honey mustard, and flake it to check carefully for bones."
+      }
+    },
+    "2026-12-12": {
+      "meal": "Veggie lasagne with garlic bread",
+      "note": "Francis's hockey open session 9:15am then the home match vs Doncaster around midday — evening's free, a new one to try.",
+      "kind": "veg",
+      "method": "oven",
+      "time": "20 min prep · 40 min bake",
+      "recipe": {
+        "ingredients": [
+          "2 tbsp olive oil",
+          "2 onions, chopped",
+          "2 garlic cloves, crushed",
+          "2 courgettes, diced",
+          "1 red pepper, diced",
+          "2 x 400g tins chopped tomatoes",
+          "2 tbsp tomato purée",
+          "1 tsp dried mixed herbs",
+          "9 dried lasagne sheets",
+          "25g butter",
+          "25g plain flour",
+          "500ml milk",
+          "100g grated cheddar",
+          "1 part-baked garlic baguette or garlic bread"
+        ],
+        "serves": "4 (2 adults, 2 kids)",
+        "steps": [
+          "Heat the oven to 190°C (170°C fan). Soften the onions, courgettes and pepper in the oil for 8-10 minutes, then add the garlic for 1 minute.",
+          "Stir in the chopped tomatoes, purée and herbs. Season, cover and simmer for 15 minutes.",
+          "Melt the butter in a separate pan, stir in the flour for 1 minute, then whisk in the milk gradually. Simmer for 3-4 minutes, stirring, until thickened, then stir in half the cheese.",
+          "Layer the vegetable sauce and lasagne sheets in an ovenproof dish, finishing with a layer of cheese sauce. Scatter over the rest of the cheese.",
+          "Bake for 35-40 minutes, until golden and the pasta is tender (cover with foil for the first 25 minutes if it's browning too fast).",
+          "Warm the garlic bread for the last 10 minutes. Rest the lasagne for 5 minutes before serving."
+        ],
+        "tip": "Mathilda: let her portion cool a little longer as the cheese sauce holds heat, and blitz some of the veg sauce smoother first if she's fussy about chunks."
+      }
+    },
+    "2026-12-13": {
+      "meal": "Slow-cooker chicken casserole",
+      "note": "This week's one meat night. Mathilda's gymnastics showcase today (show time still unconfirmed, could run into the afternoon), plus the Santa train trip at 1:30pm and Francis's hockey fixture (time TBC) — slow cooker on by 8:30am so tea's ready whenever everyone's back.",
+      "kind": "meat",
+      "method": "slow-cooker",
+      "time": "15 min prep · 6-7 hr low",
+      "recipe": {
+        "ingredients": [
+          "6 boneless chicken thighs",
+          "1 onion, chopped",
+          "2 carrots, sliced",
+          "2 celery sticks, sliced",
+          "2 leeks, sliced",
+          "400g tin chopped tomatoes",
+          "500ml chicken stock",
+          "1 tbsp tomato purée",
+          "1 tsp dried thyme",
+          "1 tbsp cornflour, mixed with a splash of water",
+          "Crusty bread, to serve"
+        ],
+        "serves": "4 (2 adults, 2 kids)",
+        "steps": [
+          "Put the onion, carrots, celery and leeks into the slow cooker.",
+          "Add the chicken thighs on top, then the tomatoes, stock, tomato purée and thyme. Season.",
+          "Cover and cook on low for 6-7 hours (or high for 3-4) until the chicken is tender and falling apart.",
+          "About 20 minutes before serving, stir in the cornflour slurry to thicken, and shred the chicken through the sauce.",
+          "Warm the crusty bread and serve alongside."
+        ],
+        "tip": "On by 8:30am before the showcase and Santa trip. Mathilda: mash her portion with a fork and check for bones. Freeze any leftovers fully cooled, portioned and labelled for the meal drawer."
+      }
+    },
+    "2026-12-14": {
+      "meal": "Veggie chickpea & spinach curry with rice",
+      "note": "Nursery Christmas Party today (daytime) — evening's free, a good day to batch-cook extra for tomorrow's busy evening.",
+      "kind": "veg",
+      "method": "hob",
+      "time": "10 min prep · 25 min cook",
+      "recipe": {
+        "ingredients": [
+          "1 tbsp vegetable oil",
+          "1 onion, chopped",
+          "2 garlic cloves, crushed",
+          "1 tsp fresh ginger, grated",
+          "2 tsp curry powder (mild)",
+          "1 tsp ground cumin",
+          "2 x 400g tins chickpeas, drained",
+          "400g tin chopped tomatoes",
+          "200ml vegetable stock",
+          "200g spinach",
+          "300g basmati rice, to serve"
+        ],
+        "serves": "4 tonight + 4 portions for Tuesday",
+        "steps": [
+          "Soften the onion in the oil for 5 minutes. Add the garlic, ginger, curry powder and cumin and cook for 1 minute.",
+          "Add the chickpeas, chopped tomatoes and stock. Simmer for 15 minutes, stirring now and then.",
+          "Take out Mathilda's portion and 4 portions to cool for Tuesday before seasoning the rest.",
+          "Stir the spinach into the remainder and cook for 3-4 minutes until wilted.",
+          "Cook the rice and serve with the curry.",
+          "Cool Tuesday's 4 portions within an hour, cover and keep in the fridge."
+        ],
+        "tip": "Mathilda: keep hers mild — no curry powder in her portion, just the chickpeas and veg."
+      }
+    },
+    "2026-12-15": {
+      "meal": "Reheat: Monday's veggie chickpea & spinach curry with rice",
+      "note": "The busiest evening of the week — Mathilda's nativity 6-6:30pm (St Andrews), Francis's Hull hockey training 6-7pm and his QEHS Christmas concert 6:30-8pm all overlap, so decide who's covering what. Quick reheat means tea's ready whenever each of you is free before you split up.",
+      "kind": "veg",
+      "method": "reheat",
+      "time": "5 min prep · 10 min",
+      "recipe": {
+        "ingredients": [
+          "4 portions of Monday's curry (from the fridge)",
+          "300g rice"
+        ],
+        "serves": "4",
+        "steps": [
+          "Tip the curry into a pan with a splash of water.",
+          "Heat gently, stirring, until bubbling and piping hot all the way through (about 8-10 minutes). Or microwave in a covered bowl for 4-5 minutes, stirring halfway.",
+          "Cook the rice while the curry heats.",
+          "Serve straightaway."
+        ],
+        "tip": "Only reheat it once, and check it's piping hot all the way through. With everyone heading different ways by 6pm, eat in shifts rather than waiting for everyone — it reheats just as well a second time in the microwave for whoever's last back."
+      }
+    },
+    "2026-12-16": {
+      "meal": "Air-fryer breaded fish fillets with mash, peas & sweetcorn",
+      "note": "Nursery Christmas Party (daytime) and Francis's Hockey Academy Night 6:15-7:45pm (The Lindum) — air fryer gets tea done fast either side of the run.",
+      "kind": "fish",
+      "method": "air-fryer",
+      "time": "5 min prep · 15 min cook",
+      "recipe": {
+        "ingredients": [
+          "4 breaded fish fillets",
+          "4 servings mash (fresh potatoes, or microwave pouches for speed)",
+          "200g frozen peas",
+          "198g tin or frozen sweetcorn",
+          "Butter & milk, for the mash (if making fresh)"
+        ],
+        "serves": "4 (2 adults, 2 kids)",
+        "steps": [
+          "Air fry the fish fillets at 190°C for 12-14 minutes, turning halfway, until golden and piping hot.",
+          "If making fresh mash, boil chunked potatoes for 15 minutes, drain, then mash with butter and a splash of milk.",
+          "Cook the peas and sweetcorn in a pan of boiling water for 4-5 minutes, or microwave.",
+          "Drain and serve everything together."
+        ],
+        "tip": "Mathilda: cut her fillet into pieces and check it's not too hot. Microwave mash pouches work well if it's been a long day."
+      }
+    },
+    "2026-12-17": {
+      "meal": "Pan-fried trout fillets with lemon butter, new potatoes & green beans",
+      "note": "Alex is away overnight at Kendrew Barracks (football then the Mess curry night, back late) — a simple one for the three of you, with a portion kept aside for him to reheat.",
+      "kind": "fish",
+      "method": "hob",
+      "time": "5 min prep · 20 min cook",
+      "recipe": {
+        "ingredients": [
+          "4 trout fillets",
+          "500g new potatoes, halved",
+          "200g green beans",
+          "25g butter",
+          "1 lemon",
+          "1 tbsp fresh parsley, chopped (optional)",
+          "1 tbsp olive oil"
+        ],
+        "serves": "4 (2 adults, 2 kids, plus a portion for Alex)",
+        "steps": [
+          "Boil the new potatoes for 15-18 minutes until tender.",
+          "Pat the trout fillets dry and season. Heat the oil in a frying pan over a medium heat and cook the trout skin-side down for 3-4 minutes, then flip and cook for 2-3 minutes more, until it flakes easily.",
+          "Lift out the trout and keep warm. Add the butter to the pan with a squeeze of lemon juice, swirl to melt, and spoon over the fillets (keep Mathilda's plain).",
+          "Steam or boil the green beans for the last 4-5 minutes of the potatoes.",
+          "Drain the potatoes, toss with a knob of butter and the parsley.",
+          "Serve the trout with the potatoes and beans. Set a portion aside to cool, then cover and fridge for Alex to reheat (gently in a pan or microwave until piping hot) when he's back."
+        ],
+        "tip": "Mathilda: keep her trout plain with no lemon butter, and flake it carefully, checking for bones."
+      }
     }
   };
 
@@ -905,7 +1090,7 @@ var RecipeKit = (function(){
   var SHOPPING_LIST_OVERRIDE = [
     {
       "cat": "Veg",
-      "name": "Onions (2)"
+      "name": "Onions (4)"
     },
     {
       "cat": "Veg",
@@ -913,11 +1098,47 @@ var RecipeKit = (function(){
     },
     {
       "cat": "Veg",
-      "name": "Leeks (3)"
+      "name": "Courgettes (2)"
     },
     {
       "cat": "Veg",
-      "name": "Lemons (2)"
+      "name": "Red pepper (1)"
+    },
+    {
+      "cat": "Veg",
+      "name": "Carrots (2)"
+    },
+    {
+      "cat": "Veg",
+      "name": "Celery (2 sticks)"
+    },
+    {
+      "cat": "Veg",
+      "name": "Leeks (2)"
+    },
+    {
+      "cat": "Veg",
+      "name": "Broccoli (1 head)"
+    },
+    {
+      "cat": "Veg",
+      "name": "Baby potatoes (600g)"
+    },
+    {
+      "cat": "Veg",
+      "name": "New potatoes (500g)"
+    },
+    {
+      "cat": "Veg",
+      "name": "Potatoes, for mash (1kg)"
+    },
+    {
+      "cat": "Veg",
+      "name": "Green beans (200g)"
+    },
+    {
+      "cat": "Veg",
+      "name": "Spinach (200g)"
     },
     {
       "cat": "Veg",
@@ -929,43 +1150,23 @@ var RecipeKit = (function(){
     },
     {
       "cat": "Veg",
-      "name": "Spinach (1 bag)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Butternut squash (1, approx 900g)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Cabbage, 1/4 white or red (1)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Carrot (1)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Lettuce leaves (1 bag)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Mushrooms (250g)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Potatoes, for mash (1kg)"
+      "name": "Lemons (2)"
     },
     {
       "cat": "Fish/meat",
-      "name": "Unsmoked gammon joint (1kg)"
+      "name": "Salmon fillets (4)"
     },
     {
       "cat": "Fish/meat",
-      "name": "Salmon fillets (2)"
+      "name": "Chicken thighs (6, boneless)"
     },
     {
       "cat": "Fish/meat",
-      "name": "Fish fingers (12)"
+      "name": "Breaded fish fillets (4)"
+    },
+    {
+      "cat": "Fish/meat",
+      "name": "Trout fillets (4)"
     },
     {
       "cat": "Dairy",
@@ -977,7 +1178,11 @@ var RecipeKit = (function(){
     },
     {
       "cat": "Dairy",
-      "name": "Crème fraîche (1 tub)"
+      "name": "Grated cheddar (100g)"
+    },
+    {
+      "cat": "Cupboard",
+      "name": "Chopped tomatoes (4 x 400g tins)"
     },
     {
       "cat": "Cupboard",
@@ -985,27 +1190,27 @@ var RecipeKit = (function(){
     },
     {
       "cat": "Cupboard",
-      "name": "Chopped tomatoes (400g tin)"
+      "name": "Basmati rice (600g)"
     },
     {
       "cat": "Cupboard",
-      "name": "Coconut milk (400ml tin)"
+      "name": "Dried lasagne sheets (1 pack)"
     },
     {
       "cat": "Cupboard",
-      "name": "Rice (600g)"
+      "name": "Wholegrain mustard"
     },
     {
       "cat": "Cupboard",
-      "name": "Risotto rice (300g)"
-    },
-    {
-      "cat": "Cupboard",
-      "name": "Pasta (350g)"
+      "name": "Honey"
     },
     {
       "cat": "Other",
-      "name": "Pitta breads (4 wholemeal)"
+      "name": "Garlic bread or baguette"
+    },
+    {
+      "cat": "Other",
+      "name": "Crusty bread"
     },
     {
       "cat": "Dairy",
@@ -1038,6 +1243,10 @@ var RecipeKit = (function(){
     {
       "cat": "Dairy",
       "name": "Parmesan or vegetarian hard cheese"
+    },
+    {
+      "cat": "Cupboard",
+      "name": "Light soy sauce"
     }
   ];
 
