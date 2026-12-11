@@ -783,23 +783,35 @@ var RecipeKit = (function(){
      so this is filled in by whoever refreshes the snapshot each night —
      null/empty means "nothing unusual, ordinary day". ---- */
   var SNAPSHOT = {
-    "updatedISO": "2026-12-10T06:06:56.029Z",
-    "forDate": "2026-12-10",
+    "updatedISO": "2026-12-11T06:07:23.445Z",
+    "forDate": "2026-12-11",
     "alexStatus": "leave",
-    "alexToday": [
+    "alexToday": [],
+    "alexTomorrow": [
         {
-            "time": null,
-            "title": "Holy Mountain",
+            "time": "14:00",
+            "title": "Austin Dinner",
             "loc": "",
-            "allDay": true
+            "allDay": false
         }
     ],
-    "alexTomorrow": [],
     "mumUnusual": null,
     "francisToday": [],
-    "francisTomorrow": [],
-    "mathildaToday": [],
-    "mathildaTomorrow": [
+    "francisTomorrow": [
+        {
+            "time": "09:15",
+            "title": "Francis - Hockey U10/U12 Open Session",
+            "loc": "The Lindum",
+            "allDay": false
+        },
+        {
+            "time": "12:00",
+            "title": "Francis: Lindum Hockey vs Doncaster (2) (Home)",
+            "loc": "Lindum Sports Association, LN2 4PE",
+            "allDay": false
+        }
+    ],
+    "mathildaToday": [
         {
             "time": "09:30",
             "title": "Gymnastics",
@@ -812,7 +824,8 @@ var RecipeKit = (function(){
             "loc": "Emmerson Pool Hire",
             "allDay": false
         }
-    ]
+    ],
+    "mathildaTomorrow": []
 };
 
   /* ---- Meal plan — mirror of the Tea Planner (the family's source of truth).
@@ -820,34 +833,6 @@ var RecipeKit = (function(){
          writes from the planner, recipes included.
          Any date not in this map shows "Nothing planned yet". ---- */
   var WEEK_MEAL_PLAN = {
-    "2026-12-09": {
-      "meal": "Fish finger pitta pockets with slaw",
-      "note": "Hockey Academy Night 6:15-7:45pm (The Lindum) — air fryer gets tea done fast either side of the run.",
-      "kind": "fish",
-      "method": "air-fryer",
-      "time": "10 min prep · 10 min cook",
-      "recipe": {
-        "ingredients": [
-          "12 fish fingers",
-          "4 wholemeal pitta breads",
-          "1/4 white or red cabbage, finely shredded",
-          "1 carrot, grated",
-          "3 tbsp mayonnaise",
-          "1 tsp lemon juice",
-          "A few lettuce leaves",
-          "Ketchup or tartare sauce, to serve"
-        ],
-        "serves": "4 (2 adults, 2 kids)",
-        "steps": [
-          "Air fry the fish fingers at 180°C for 10 minutes, turning halfway, until golden and piping hot.",
-          "While they cook, mix the cabbage and carrot with the mayonnaise and lemon juice to make the slaw. Season.",
-          "Warm the pittas briefly and split them open.",
-          "Fill each pitta with lettuce, 3 fish fingers and a spoonful of slaw.",
-          "Serve with ketchup or tartare sauce on the side."
-        ],
-        "tip": "Mathilda: fish fingers and pitta plain, slaw on the side so she can dip or avoid it. Cut her pitta into fingers."
-      }
-    },
     "2026-12-10": {
       "meal": "Creamy mushroom & leek risotto",
       "note": "Free evening, nothing on for tea — a relaxed one to round off the week.",

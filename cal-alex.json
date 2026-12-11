@@ -13,14 +13,17 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Holy Mountain",
+   "summary": "Austin Dinner",
    "start": {
-    "date": "2026-12-10"
+    "dateTime": "2026-12-12T14:00:00Z",
+    "timeZone": "Europe/London"
    },
    "end": {
-    "date": "2026-12-11"
+    "dateTime": "2026-12-12T15:00:00Z",
+    "timeZone": "Europe/London"
    },
    "status": "confirmed",
+   "colorId": "4",
    "eventType": "DEFAULT"
   }
  ]
