@@ -49,15 +49,7 @@
  },
  {
   "cat": "Veg",
-  "name": "New potatoes (500g)"
- },
- {
-  "cat": "Veg",
   "name": "Potatoes, for mash (1kg)"
- },
- {
-  "cat": "Veg",
-  "name": "Green beans (200g)"
  },
  {
   "cat": "Veg",
@@ -66,14 +58,6 @@
  {
   "cat": "Veg",
   "name": "Fresh ginger (1 piece)"
- },
- {
-  "cat": "Veg",
-  "name": "Fresh parsley (1 pack)"
- },
- {
-  "cat": "Veg",
-  "name": "Lemons (2)"
  },
  {
   "cat": "Fish/meat",
@@ -86,10 +70,6 @@
  {
   "cat": "Fish/meat",
   "name": "Breaded fish fillets (4)"
- },
- {
-  "cat": "Fish/meat",
-  "name": "Trout fillets (4)"
  },
  {
   "cat": "Dairy",
@@ -113,7 +93,7 @@
  },
  {
   "cat": "Cupboard",
-  "name": "Basmati rice (600g)"
+  "name": "Basmati rice (450g)"
  },
  {
   "cat": "Cupboard",

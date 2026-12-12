@@ -58,7 +58,7 @@
  },
  "2026-12-13": {
   "meal": "Slow-cooker chicken casserole",
-  "note": "This week's one meat night. Mathilda's gymnastics showcase today (show time still unconfirmed, could run into the afternoon), plus the Santa train trip at 1:30pm and Francis's hockey fixture (time TBC) — slow cooker on by 8:30am so tea's ready whenever everyone's back.",
+  "note": "Out most of the day for the Santa train trip (1:30pm), so the slow cooker goes on by 8:30am and tea's ready whenever you're back.",
   "kind": "meat",
   "method": "slow-cooker",
   "time": "15 min prep · 6-7 hr low",
@@ -89,7 +89,7 @@
  },
  "2026-12-14": {
   "meal": "Veggie chickpea & spinach curry with rice",
-  "note": "Nursery Christmas Party today (daytime) — evening's free, a good day to batch-cook extra for tomorrow's busy evening.",
+  "note": "Nursery Christmas Party today (daytime) — evening's free. Make 2 extra portions for Alex and Frank to reheat on Tuesday.",
   "kind": "veg",
   "method": "hob",
   "time": "10 min prep · 25 min cook",
@@ -107,37 +107,37 @@
     "200g spinach",
     "300g basmati rice, to serve"
    ],
-   "serves": "4 tonight + 4 portions for Tuesday",
+   "serves": "4 tonight + 2 portions for Tuesday",
    "steps": [
     "Soften the onion in the oil for 5 minutes. Add the garlic, ginger, curry powder and cumin and cook for 1 minute.",
     "Add the chickpeas, chopped tomatoes and stock. Simmer for 15 minutes, stirring now and then.",
-    "Take out Mathilda's portion and 4 portions to cool for Tuesday before seasoning the rest.",
+    "Take out Mathilda's portion before seasoning the rest.",
     "Stir the spinach into the remainder and cook for 3-4 minutes until wilted.",
     "Cook the rice and serve with the curry.",
-    "Cool Tuesday's 4 portions within an hour, cover and keep in the fridge."
+    "Set 2 portions aside for Tuesday: cool within an hour, cover and keep in the fridge."
    ],
    "tip": "Mathilda: keep hers mild — no curry powder in her portion, just the chickpeas and veg."
   }
  },
  "2026-12-15": {
-  "meal": "Reheat: Monday's veggie chickpea & spinach curry with rice",
-  "note": "The busiest evening of the week — Mathilda's nativity 6-6:30pm (St Andrews), Francis's Hull hockey training 6-7pm and his QEHS Christmas concert 6:30-8pm all overlap, so decide who's covering what. Quick reheat means tea's ready whenever each of you is free before you split up.",
+  "meal": "Reheat: Monday's chickpea & spinach curry (Alex & Frank)",
+  "note": "Mathilda's nativity 6-6:30pm (St Andrews) — just 2 portions of Monday's curry for Alex and Frank to reheat whenever they're in.",
   "kind": "veg",
   "method": "reheat",
   "time": "5 min prep · 10 min",
   "recipe": {
    "ingredients": [
-    "4 portions of Monday's curry (from the fridge)",
-    "300g rice"
+    "2 portions of Monday's curry (from the fridge)",
+    "150g rice, or 1 microwave rice pouch"
    ],
-   "serves": "4",
+   "serves": "2 (Alex & Frank)",
    "steps": [
     "Tip the curry into a pan with a splash of water.",
-    "Heat gently, stirring, until bubbling and piping hot all the way through (about 8-10 minutes). Or microwave in a covered bowl for 4-5 minutes, stirring halfway.",
-    "Cook the rice while the curry heats.",
+    "Heat gently, stirring, until bubbling and piping hot all the way through (about 8 minutes). Or microwave in a covered bowl for 3-4 minutes, stirring halfway.",
+    "Cook the rice or heat the pouch while the curry heats.",
     "Serve straightaway."
    ],
-   "tip": "Only reheat it once, and check it's piping hot all the way through. With everyone heading different ways by 6pm, eat in shifts rather than waiting for everyone — it reheats just as well a second time in the microwave for whoever's last back."
+   "tip": "Only reheat it once, and check it's piping hot all the way through."
   }
  },
  "2026-12-16": {
@@ -165,31 +165,10 @@
   }
  },
  "2026-12-17": {
-  "meal": "Pan-fried trout fillets with lemon butter, new potatoes & green beans",
-  "note": "Alex is away overnight at Kendrew Barracks (football then the Mess curry night, back late) — a simple one for the three of you, with a portion kept aside for him to reheat.",
-  "kind": "fish",
-  "method": "hob",
-  "time": "5 min prep · 20 min cook",
-  "recipe": {
-   "ingredients": [
-    "4 trout fillets",
-    "500g new potatoes, halved",
-    "200g green beans",
-    "25g butter",
-    "1 lemon",
-    "1 tbsp fresh parsley, chopped (optional)",
-    "1 tbsp olive oil"
-   ],
-   "serves": "4 (2 adults, 2 kids, plus a portion for Alex)",
-   "steps": [
-    "Boil the new potatoes for 15-18 minutes until tender.",
-    "Pat the trout fillets dry and season. Heat the oil in a frying pan over a medium heat and cook the trout skin-side down for 3-4 minutes, then flip and cook for 2-3 minutes more, until it flakes easily.",
-    "Lift out the trout and keep warm. Add the butter to the pan with a squeeze of lemon juice, swirl to melt, and spoon over the fillets (keep Mathilda's plain).",
-    "Steam or boil the green beans for the last 4-5 minutes of the potatoes.",
-    "Drain the potatoes, toss with a knob of butter and the parsley.",
-    "Serve the trout with the potatoes and beans. Set a portion aside to cool, then cover and fridge for Alex to reheat (gently in a pan or microwave until piping hot) when he's back."
-   ],
-   "tip": "Mathilda: keep her trout plain with no lemon butter, and flake it carefully, checking for bones."
-  }
+  "meal": "Jess & Frank: picking something up on the day",
+  "note": "Alex away overnight at Kendrew Barracks. No cooking planned — Jess will grab something on the day.",
+  "kind": "out",
+  "method": "no-cook",
+  "time": "No cooking"
  }
 }
