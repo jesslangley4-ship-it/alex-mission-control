@@ -1,5 +1,17 @@
 [
  {
+  "cat": "Fish/meat",
+  "name": "Steaks (4, sirloin or rump) — for tonight"
+ },
+ {
+  "cat": "Veg",
+  "name": "Potatoes for wedges (1kg)"
+ },
+ {
+  "cat": "Veg",
+  "name": "Salad leaves, tomatoes & cucumber"
+ },
+ {
   "cat": "Veg",
   "name": "Onions (4)"
  },

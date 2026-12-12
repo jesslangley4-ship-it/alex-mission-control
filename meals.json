@@ -29,38 +29,31 @@
   }
  },
  "2026-12-12": {
-  "meal": "Veggie lasagne with garlic bread",
-  "note": "Francis's hockey open session 9:15am then the home match vs Doncaster around midday — evening's free, a new one to try.",
-  "kind": "veg",
-  "method": "oven",
-  "time": "20 min prep · 40 min bake",
+  "meal": "Steak with homemade potato wedges & salad",
+  "note": "Francis's hockey open session 9:15am then the home match vs Doncaster around midday — evening's free, a Saturday treat.",
+  "kind": "meat",
+  "method": "air-fryer",
+  "time": "10 min prep · 30 min cook",
   "recipe": {
    "ingredients": [
+    "4 steaks (sirloin or rump, about 2cm thick; take them out of the fridge 30 minutes before cooking)",
+    "1kg potatoes, cut into wedges (skin on)",
     "2 tbsp olive oil",
-    "2 onions, chopped",
-    "2 garlic cloves, crushed",
-    "2 courgettes, diced",
-    "1 red pepper, diced",
-    "2 x 400g tins chopped tomatoes",
-    "2 tbsp tomato purée",
-    "1 tsp dried mixed herbs",
-    "9 dried lasagne sheets",
-    "25g butter",
-    "25g plain flour",
-    "500ml milk",
-    "100g grated cheddar",
-    "1 part-baked garlic baguette or garlic bread"
+    "1 tsp smoked paprika",
+    "Knob of butter and 1 garlic clove, lightly crushed (optional, for the steaks)",
+    "Salad: leaves, tomatoes and cucumber",
+    "Peppercorn sauce, mustard or ketchup, to serve"
    ],
    "serves": "4 (2 adults, 2 kids)",
    "steps": [
-    "Heat the oven to 190°C (170°C fan). Soften the onions, courgettes and pepper in the oil for 8-10 minutes, then add the garlic for 1 minute.",
-    "Stir in the chopped tomatoes, purée and herbs. Season, cover and simmer for 15 minutes.",
-    "Melt the butter in a separate pan, stir in the flour for 1 minute, then whisk in the milk gradually. Simmer for 3-4 minutes, stirring, until thickened, then stir in half the cheese.",
-    "Layer the vegetable sauce and lasagne sheets in an ovenproof dish, finishing with a layer of cheese sauce. Scatter over the rest of the cheese.",
-    "Bake for 35-40 minutes, until golden and the pasta is tender (cover with foil for the first 25 minutes if it's browning too fast).",
-    "Warm the garlic bread for the last 10 minutes. Rest the lasagne for 5 minutes before serving."
+    "Toss the wedges in 1 tbsp oil, the paprika and a good pinch of salt. Air fry at 200°C for 25 minutes, shaking every 8 minutes, until golden and crisp. (Or roast at 220°C / 200°C fan for 35–40 minutes.)",
+    "While the wedges cook, pat the steaks dry and season well with salt and pepper.",
+    "When the wedges have about 10 minutes left, heat a heavy frying pan until it's smoking hot. Rub the steaks with the rest of the oil.",
+    "Cook for 2–3 minutes a side for medium-rare, 3–4 for medium, or 5 for well done. Add the butter and garlic for the last minute and spoon it over.",
+    "Rest the steaks on a board for 5 minutes, then slice.",
+    "Serve with the wedges, salad and sauces."
    ],
-   "tip": "Mathilda: let her portion cool a little longer as the cheese sauce holds heat, and blitz some of the veg sauce smoother first if she's fussy about chunks."
+   "tip": "Mathilda: cook her piece well done, slice it into thin strips against the grain, and give her plain wedges. The kids may prefer one steak sliced between them."
   }
  },
  "2026-12-13": {
