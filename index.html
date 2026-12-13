@@ -783,34 +783,13 @@ var RecipeKit = (function(){
      so this is filled in by whoever refreshes the snapshot each night —
      null/empty means "nothing unusual, ordinary day". ---- */
   var SNAPSHOT = {
-    "updatedISO": "2026-12-12T10:17:28.703Z",
-    "forDate": "2026-12-12",
+    "updatedISO": "2026-12-13T06:06:57.030Z",
+    "forDate": "2026-12-13",
     "alexStatus": "leave",
-    "alexToday": [
-        {
-            "time": "14:00",
-            "title": "Austin Dinner",
-            "loc": "",
-            "allDay": false
-        }
-    ],
+    "alexToday": [],
     "alexTomorrow": [],
     "mumUnusual": null,
     "francisToday": [
-        {
-            "time": "09:15",
-            "title": "Francis - Hockey U10/U12 Open Session",
-            "loc": "The Lindum",
-            "allDay": false
-        },
-        {
-            "time": "12:00",
-            "title": "Francis: Lindum Hockey vs Doncaster (2) (Home)",
-            "loc": "Lindum Sports Association, LN2 4PE",
-            "allDay": false
-        }
-    ],
-    "francisTomorrow": [
         {
             "time": null,
             "title": "Francis - U12 Boys Hockey Fixture (Time TBC)",
@@ -818,11 +797,19 @@ var RecipeKit = (function(){
             "allDay": true
         }
     ],
-    "mathildaToday": [],
-    "mathildaTomorrow": [
+    "francisTomorrow": [],
+    "mathildaToday": [
         {
             "time": null,
             "title": "Mathilda: Allegro Gymnastics Showcase (confirm which show)",
+            "loc": "",
+            "allDay": true
+        }
+    ],
+    "mathildaTomorrow": [
+        {
+            "time": null,
+            "title": "Nursery Christmas Party",
             "loc": "",
             "allDay": true
         }
@@ -834,35 +821,6 @@ var RecipeKit = (function(){
          writes from the planner, recipes included.
          Any date not in this map shows "Nothing planned yet". ---- */
   var WEEK_MEAL_PLAN = {
-    "2026-12-11": {
-      "meal": "Honey mustard salmon traybake with roasted potatoes & broccoli",
-      "note": "Gymnastics 9:30am & swimming 1:30pm earlier today — evening's free, a new one to try.",
-      "kind": "fish",
-      "method": "oven",
-      "time": "10 min prep · 30 min oven",
-      "recipe": {
-        "ingredients": [
-          "4 salmon fillets",
-          "600g baby potatoes, halved",
-          "1 head broccoli, cut into florets",
-          "1 tbsp olive oil",
-          "1 tbsp wholegrain mustard",
-          "1 tbsp honey",
-          "1 lemon",
-          "Salt and pepper"
-        ],
-        "serves": "4 (2 adults, 2 kids)",
-        "steps": [
-          "Heat the oven to 200°C (180°C fan). Toss the potatoes in half the oil and a pinch of salt, spread on a large tray and roast for 15 minutes.",
-          "Mix the honey, mustard and a squeeze of lemon juice in a small bowl.",
-          "Push the potatoes to one side, add the salmon fillets skin-side down, and brush the tops with the honey mustard mix (leave one fillet plain for Mathilda).",
-          "Roast for a further 12-15 minutes, until the salmon flakes easily and the potatoes are tender and golden.",
-          "Steam or boil the broccoli for the last 4-5 minutes.",
-          "Serve the salmon and potatoes with the broccoli and lemon wedges."
-        ],
-        "tip": "Mathilda: keep her salmon plain with no honey mustard, and flake it to check carefully for bones."
-      }
-    },
     "2026-12-12": {
       "meal": "Steak with homemade potato wedges & salad",
       "note": "Francis's hockey open session 9:15am then the home match vs Doncaster around midday — evening's free, a Saturday treat.",
@@ -1020,75 +978,11 @@ var RecipeKit = (function(){
   var SHOPPING_LIST_OVERRIDE = [
     {
       "cat": "Fish/meat",
-      "name": "Steaks (4, sirloin or rump) — for tonight"
-    },
-    {
-      "cat": "Veg",
-      "name": "Potatoes for wedges (1kg)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Salad leaves, tomatoes & cucumber"
-    },
-    {
-      "cat": "Veg",
-      "name": "Onions (4)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Garlic (4 cloves)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Courgettes (2)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Red pepper (1)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Carrots (2)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Celery (2 sticks)"
+      "name": "Breaded fish fillets (4)"
     },
     {
       "cat": "Veg",
       "name": "Leeks (2)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Broccoli (1 head)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Baby potatoes (600g)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Potatoes, for mash (1kg)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Spinach (200g)"
-    },
-    {
-      "cat": "Veg",
-      "name": "Fresh ginger (1 piece)"
-    },
-    {
-      "cat": "Fish/meat",
-      "name": "Salmon fillets (4)"
-    },
-    {
-      "cat": "Fish/meat",
-      "name": "Chicken thighs (6, boneless)"
-    },
-    {
-      "cat": "Fish/meat",
-      "name": "Breaded fish fillets (4)"
     },
     {
       "cat": "Dairy",
@@ -1097,78 +991,6 @@ var RecipeKit = (function(){
     {
       "cat": "Dairy",
       "name": "Milk (if low)"
-    },
-    {
-      "cat": "Dairy",
-      "name": "Grated cheddar (100g)"
-    },
-    {
-      "cat": "Cupboard",
-      "name": "Chopped tomatoes (4 x 400g tins)"
-    },
-    {
-      "cat": "Cupboard",
-      "name": "Chickpeas (2 x 400g tins)"
-    },
-    {
-      "cat": "Cupboard",
-      "name": "Basmati rice (450g)"
-    },
-    {
-      "cat": "Cupboard",
-      "name": "Dried lasagne sheets (1 pack)"
-    },
-    {
-      "cat": "Cupboard",
-      "name": "Wholegrain mustard"
-    },
-    {
-      "cat": "Cupboard",
-      "name": "Honey"
-    },
-    {
-      "cat": "Other",
-      "name": "Garlic bread or baguette"
-    },
-    {
-      "cat": "Other",
-      "name": "Crusty bread"
-    },
-    {
-      "cat": "Dairy",
-      "name": "Oat milk"
-    },
-    {
-      "cat": "Other",
-      "name": "Bread"
-    },
-    {
-      "cat": "Other",
-      "name": "Nice bread rolls"
-    },
-    {
-      "cat": "Other",
-      "name": "Wine"
-    },
-    {
-      "cat": "Cupboard",
-      "name": "Mayonnaise"
-    },
-    {
-      "cat": "Cupboard",
-      "name": "Tinned sweetcorn"
-    },
-    {
-      "cat": "Other",
-      "name": "Frozen peas"
-    },
-    {
-      "cat": "Dairy",
-      "name": "Parmesan or vegetarian hard cheese"
-    },
-    {
-      "cat": "Cupboard",
-      "name": "Light soy sauce"
     }
   ];
 
