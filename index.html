@@ -783,21 +783,32 @@ var RecipeKit = (function(){
      so this is filled in by whoever refreshes the snapshot each night —
      null/empty means "nothing unusual, ordinary day". ---- */
   var SNAPSHOT = {
-    "updatedISO": "2026-12-15T06:07:13.748Z",
-    "forDate": "2026-12-15",
+    "updatedISO": "2026-12-16T06:07:10.515Z",
+    "forDate": "2026-12-16",
     "alexStatus": "leave",
     "alexToday": [],
-    "alexTomorrow": [],
-    "mumUnusual": null,
-    "francisToday": [
+    "alexTomorrow": [
         {
-            "time": "18:30",
-            "title": "Francis: QEHS Evening Christmas Concert",
-            "loc": "",
+            "time": null,
+            "title": "Back in Camp",
+            "loc": "Kendrew Barracks (Cottesmore, Oakham Le15 7Bl, Uk, Cottesmore, LE15 7BL)",
+            "allDay": true
+        },
+        {
+            "time": "14:00",
+            "title": "Officers Vs Warrant Officers & Sergeants Football",
+            "loc": "Kendrew Barracks (Cottesmore, Oakham Le15 7Bl, Uk, Cottesmore, LE15 7BL)",
+            "allDay": false
+        },
+        {
+            "time": "17:25",
+            "title": "FW: Officers' - Warrant Officers' & Sergeants' Mess Christmas Games Night Curry",
+            "loc": "Officers' Mess",
             "allDay": false
         }
     ],
-    "francisTomorrow": [
+    "mumUnusual": null,
+    "francisToday": [
         {
             "time": "18:15",
             "title": "Francis - Hockey Academy Night (U10/U12)",
@@ -805,22 +816,16 @@ var RecipeKit = (function(){
             "allDay": false
         }
     ],
+    "francisTomorrow": [],
     "mathildaToday": [
-        {
-            "time": "12:00",
-            "title": "Nursery Christmas Dinner (12pm) – nursery closes 5:30pm today",
-            "loc": "",
-            "allDay": false
-        }
-    ],
-    "mathildaTomorrow": [
         {
             "time": null,
             "title": "Nursery Christmas Party",
             "loc": "",
             "allDay": true
         }
-    ]
+    ],
+    "mathildaTomorrow": []
 };
 
   /* ---- Meal plan — mirror of the Tea Planner (the family's source of truth).
@@ -828,38 +833,6 @@ var RecipeKit = (function(){
          writes from the planner, recipes included.
          Any date not in this map shows "Nothing planned yet". ---- */
   var WEEK_MEAL_PLAN = {
-    "2026-12-14": {
-      "meal": "Veggie chickpea & spinach curry with rice",
-      "note": "Nursery Christmas Party today (daytime) — evening's free. Make 2 extra portions for Alex and Frank to reheat on Tuesday.",
-      "kind": "veg",
-      "method": "hob",
-      "time": "10 min prep · 25 min cook",
-      "recipe": {
-        "ingredients": [
-          "1 tbsp vegetable oil",
-          "1 onion, chopped",
-          "2 garlic cloves, crushed",
-          "1 tsp fresh ginger, grated",
-          "2 tsp curry powder (mild)",
-          "1 tsp ground cumin",
-          "2 x 400g tins chickpeas, drained",
-          "400g tin chopped tomatoes",
-          "200ml vegetable stock",
-          "200g spinach",
-          "300g basmati rice, to serve"
-        ],
-        "serves": "4 tonight + 2 portions for Tuesday",
-        "steps": [
-          "Soften the onion in the oil for 5 minutes. Add the garlic, ginger, curry powder and cumin and cook for 1 minute.",
-          "Add the chickpeas, chopped tomatoes and stock. Simmer for 15 minutes, stirring now and then.",
-          "Take out Mathilda's portion before seasoning the rest.",
-          "Stir the spinach into the remainder and cook for 3-4 minutes until wilted.",
-          "Cook the rice and serve with the curry.",
-          "Set 2 portions aside for Tuesday: cool within an hour, cover and keep in the fridge."
-        ],
-        "tip": "Mathilda: keep hers mild — no curry powder in her portion, just the chickpeas and veg."
-      }
-    },
     "2026-12-15": {
       "meal": "Reheat: Monday's chickpea & spinach curry (Alex & Frank)",
       "note": "Mathilda's nativity 6-6:30pm (St Andrews) — just 2 portions of Monday's curry for Alex and Frank to reheat whenever they're in.",
