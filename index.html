@@ -783,21 +783,13 @@ var RecipeKit = (function(){
      so this is filled in by whoever refreshes the snapshot each night —
      null/empty means "nothing unusual, ordinary day". ---- */
   var SNAPSHOT = {
-    "updatedISO": "2026-12-18T06:07:25.085Z",
-    "forDate": "2026-12-18",
+    "updatedISO": "2026-12-19T06:07:09.779Z",
+    "forDate": "2026-12-19",
     "alexStatus": "leave",
-    "alexToday": [
-        {
-            "time": null,
-            "title": "Dune 3 release",
-            "loc": "",
-            "allDay": true
-        }
-    ],
+    "alexToday": [],
     "alexTomorrow": [],
     "mumUnusual": null,
-    "francisToday": [],
-    "francisTomorrow": [
+    "francisToday": [
         {
             "time": null,
             "title": "QEHS: Christmas holidays (school closed)",
@@ -811,21 +803,23 @@ var RecipeKit = (function(){
             "allDay": false
         }
     ],
-    "mathildaToday": [
+    "francisTomorrow": [
         {
-            "time": "09:30",
-            "title": "Gymnastics",
-            "loc": "Allegro Gymnastics Academy",
-            "allDay": false
-        },
-        {
-            "time": "13:30",
-            "title": "Swimming",
-            "loc": "Emmerson Pool Hire",
-            "allDay": false
+            "time": null,
+            "title": "QEHS: Christmas holidays (school closed)",
+            "loc": "",
+            "allDay": true
         }
     ],
-    "mathildaTomorrow": []
+    "mathildaToday": [],
+    "mathildaTomorrow": [
+        {
+            "time": "14:00",
+            "title": "Mathilda: Allegro Gymnastics Christmas Party",
+            "loc": "Allegro Gymnastics Academy",
+            "allDay": false
+        }
+    ]
 };
 
   /* ---- Meal plan — mirror of the Tea Planner (the family's source of truth).
@@ -833,13 +827,6 @@ var RecipeKit = (function(){
          writes from the planner, recipes included.
          Any date not in this map shows "Nothing planned yet". ---- */
   var WEEK_MEAL_PLAN = {
-    "2026-12-17": {
-      "meal": "Jess & Frank: picking something up on the day",
-      "note": "Alex away overnight at Kendrew Barracks. No cooking planned — Jess will grab something on the day.",
-      "kind": "out",
-      "method": "no-cook",
-      "time": "No cooking"
-    },
     "2026-12-18": {
       "meal": "Fish pie with mashed potato topping",
       "note": "Last day of term — civvies day & talent shows at school, gymnastics 9:30am and swimming 1:30pm done earlier, evening's free. A cosy one to kick off the holidays.",

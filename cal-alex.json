@@ -11,18 +11,6 @@
    "status": "confirmed",
    "colorId": "5",
    "eventType": "DEFAULT"
-  },
-  {
-   "summary": "Dune 3 release",
-   "start": {
-    "date": "2026-12-18"
-   },
-   "end": {
-    "date": "2026-12-19"
-   },
-   "status": "confirmed",
-   "colorId": "4",
-   "eventType": "DEFAULT"
   }
  ]
 }
