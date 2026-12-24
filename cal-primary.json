@@ -12,41 +12,31 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Nursery closed for Christmas (date to be confirmed)",
+   "summary": "Gymnastics",
    "start": {
-    "date": "2026-12-23"
+    "dateTime": "2026-12-25T09:30:00Z",
+    "timeZone": "Europe/London"
    },
    "end": {
-    "date": "2026-12-24"
+    "dateTime": "2026-12-25T10:30:00Z",
+    "timeZone": "Europe/London"
    },
    "status": "confirmed",
+   "location": "Allegro Gymnastics Academy",
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Jess work meal",
+   "summary": "Swimming",
    "start": {
-    "dateTime": "2026-12-23T18:00:00Z",
+    "dateTime": "2026-12-25T13:30:00Z",
     "timeZone": "Europe/London"
    },
    "end": {
-    "dateTime": "2026-12-23T19:00:00Z",
+    "dateTime": "2026-12-25T14:30:00Z",
     "timeZone": "Europe/London"
    },
    "status": "confirmed",
-   "eventType": "DEFAULT"
-  },
-  {
-   "summary": "Francis - Hockey Academy Night (U10/U12)",
-   "start": {
-    "dateTime": "2026-12-23T18:15:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-23T19:45:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "The Lindum",
+   "location": "Emmerson Pool Hire",
    "eventType": "DEFAULT"
   }
  ]

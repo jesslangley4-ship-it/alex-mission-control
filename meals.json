@@ -1,35 +1,4 @@
 {
- "2026-12-22": {
-  "meal": "Creamy mushroom & butter bean stroganoff with rice",
-  "note": "Jess seeing Pete for his birthday today — a quiet, easy one for the rest of you this evening.",
-  "kind": "veg",
-  "method": "hob",
-  "time": "10 min prep · 20 min cook",
-  "recipe": {
-   "ingredients": [
-    "1 tbsp olive oil, plus a knob of butter",
-    "1 onion, chopped",
-    "300g mushrooms, sliced",
-    "2 garlic cloves, crushed",
-    "1 tsp paprika",
-    "2 x 400g tins butter beans, drained",
-    "200ml vegetable stock",
-    "150ml crème fraîche",
-    "300g rice, to serve",
-    "Small handful fresh parsley, chopped (optional)"
-   ],
-   "serves": "4 (2 adults, 2 kids)",
-   "steps": [
-    "Soften the onion in the oil and butter for 5 minutes. Add the mushrooms and cook for 5–6 minutes until golden.",
-    "Add the garlic and paprika and cook for 1 minute.",
-    "Stir in the butter beans and stock and simmer for 8–10 minutes until slightly thickened.",
-    "Take out Mathilda's portion now, keeping hers plain.",
-    "Stir the crème fraîche through the rest and warm gently for 2–3 minutes — don't let it boil hard or it can split.",
-    "Cook the rice while the sauce finishes. Serve the stroganoff over rice, scattered with parsley."
-   ],
-   "tip": "Mathilda: keep hers without the paprika, and mash a few of the butter beans if she's fussy about texture."
-  }
- },
  "2026-12-23": {
   "meal": "Reheat: Sunday's sweet potato & spinach dhal with rice",
   "note": "Busy one — Jess's work meal 6-7pm clashes with Francis's Hockey Academy Night 6:15-7:45pm (The Lindum). Alex gets tea on from Sunday's batch while you're both out, kept warm for whoever's back last.",
@@ -76,6 +45,208 @@
     "Drain the potatoes and toss with the butter. Serve with lemon wedges."
    ],
    "tip": "Air fryer instead: 180°C for 10-12 minutes. Flake Mathilda's portion and check carefully for bones."
+  }
+ },
+ "2026-12-25": {
+  "meal": "Christmas Day tea: cold turkey & ham, bubble & squeak, pickles & mince pies",
+  "note": "Christmas Day — a light buffet tea in the evening after today's big lunch, using the day's leftovers. This week's one meat night. Gymnastics (9:30am) and swimming (1:30pm) are both daytime, so they don't affect tea.",
+  "kind": "meat",
+  "method": "hob",
+  "time": "15 min prep · 15 min cook",
+  "recipe": {
+   "ingredients": [
+    "Leftover roast potatoes and veg (about 400g), chopped",
+    "1 small onion, finely chopped",
+    "1 tbsp oil or leftover goose/duck fat",
+    "Leftover cold turkey, sliced (about 300g)",
+    "Leftover cold ham, sliced (about 150g)",
+    "Mixed pickles, chutney and cranberry sauce, to serve",
+    "A few slices of bread and butter",
+    "4 mince pies, to finish"
+   ],
+   "serves": "4 (2 adults, 2 kids)",
+   "steps": [
+    "Tip the leftover potatoes and veg into a bowl and roughly mash with a fork, keeping some texture.",
+    "Heat the oil in a frying pan and soften the onion for 3-4 minutes, then add the potato mix.",
+    "Press it down and fry for 6-8 minutes without stirring too much, until crisp and golden underneath, then flip in sections to crisp the other side.",
+    "Arrange the cold turkey and ham on a big plate or board with the bread, pickles, chutney and cranberry sauce.",
+    "Serve the bubble and squeak alongside, and finish with mince pies."
+   ],
+   "tip": "Mathilda: keep her bubble and squeak plain (no onion), cut the turkey and ham small, and skip the pickles. Still worth checking the meat for any stray bones or stuffing bits."
+  }
+ },
+ "2026-12-26": {
+  "meal": "Veggie lasagne with garlic bread (double batch)",
+  "note": "Boxing Day — Francis's hockey open session is 9:15-10:15am, evening's free. A good day to batch-cook a double portion: one dish tonight, one to reheat for Wednesday's busy Hockey Academy Night.",
+  "kind": "veg",
+  "method": "batch",
+  "time": "25 min prep · 45 min bake",
+  "recipe": {
+   "ingredients": [
+    "4 tbsp olive oil",
+    "2 onions, finely chopped",
+    "3 garlic cloves, crushed",
+    "2 courgettes, diced",
+    "2 carrots, grated",
+    "250g mushrooms, chopped",
+    "2 x 400g tins chopped tomatoes",
+    "690g passata",
+    "2 tbsp tomato purée",
+    "1 tsp dried mixed herbs",
+    "16 lasagne sheets",
+    "100g butter",
+    "100g plain flour",
+    "1.2 litres milk",
+    "200g grated cheddar",
+    "2 garlic baguettes, to serve"
+   ],
+   "serves": "4 tonight + 4 for Wednesday",
+   "steps": [
+    "Soften the onions, courgettes and carrots in the oil for 8 minutes, then add the garlic and mushrooms for 5 more minutes.",
+    "Stir in the chopped tomatoes, passata, purée and herbs. Season and simmer for 15 minutes.",
+    "Meanwhile make the white sauce: melt the butter, stir in the flour for 1 minute, then whisk in the milk gradually. Simmer, stirring, for 5 minutes until thick.",
+    "Layer the tomato sauce, lasagne sheets and white sauce in two ovenproof dishes, finishing each with white sauce and cheese on top.",
+    "Bake one dish at 190°C (170°C fan) for 40-45 minutes until golden, bubbling and the pasta is tender.",
+    "Let the second dish cool completely within an hour, then cover and keep it in the fridge for Wednesday.",
+    "Warm the garlic bread in the oven for the last 10 minutes and serve alongside."
+   ],
+   "tip": "Mathilda: take her portion out before layering if she prefers it plainer, and blitz a little of the sauce smooth if she's fussy about chunks. Make sure the fridge portion is fully cool before covering."
+  }
+ },
+ "2026-12-27": {
+  "meal": "Pan-fried trout fillets with lemon butter, new potatoes & green beans",
+  "note": "Free Sunday, nothing on for tea — a new one from the favourites list to try.",
+  "kind": "fish",
+  "method": "hob",
+  "time": "10 min prep · 20 min cook",
+  "recipe": {
+   "ingredients": [
+    "4 trout fillets",
+    "500g new potatoes, halved",
+    "200g green beans",
+    "40g butter",
+    "1 lemon",
+    "1 tbsp plain flour, for dusting",
+    "Small handful fresh parsley, chopped (optional)"
+   ],
+   "serves": "4 (2 adults, 2 kids)",
+   "steps": [
+    "Boil the new potatoes for 15 minutes until tender.",
+    "Pat the trout fillets dry, dust lightly with the flour and season.",
+    "Melt half the butter in a large frying pan over a medium-high heat. Fry the trout skin-side down for 3-4 minutes, then flip for 2 minutes until just cooked through.",
+    "Lift the trout out, add the rest of the butter and a squeeze of lemon to the pan, swirl and spoon over the fillets.",
+    "Steam or boil the green beans for the last 4 minutes of the potatoes.",
+    "Drain the potatoes, toss with a knob of butter and the parsley. Serve with the trout, beans and lemon wedges."
+   ],
+   "tip": "Mathilda: flake her trout into small pieces and check carefully for bones, and leave the lemon butter off her portion."
+  }
+ },
+ "2026-12-28": {
+  "meal": "Butternut squash, chickpea & spinach curry",
+  "note": "Free evening — a new curry from the favourites list to try.",
+  "kind": "veg",
+  "method": "hob",
+  "time": "15 min prep · 25 min cook",
+  "recipe": {
+   "ingredients": [
+    "1 tbsp vegetable oil",
+    "1 onion, chopped",
+    "2 garlic cloves, crushed",
+    "1 tsp fresh ginger, grated",
+    "2 tsp mild curry powder",
+    "1 tsp ground cumin",
+    "1 small butternut squash, peeled and diced (about 600g)",
+    "400g tin chickpeas, drained",
+    "400g tin chopped tomatoes",
+    "200ml vegetable stock",
+    "200g spinach",
+    "300g basmati rice, to serve"
+   ],
+   "serves": "4 (2 adults, 2 kids)",
+   "steps": [
+    "Soften the onion in the oil for 5 minutes. Add the garlic, ginger, curry powder and cumin and cook for 1 minute.",
+    "Add the butternut squash, chickpeas, chopped tomatoes and stock. Simmer for 18-20 minutes, stirring now and then, until the squash is tender.",
+    "Take out Mathilda's portion before stirring in the spinach.",
+    "Stir the spinach into the rest and cook for 3-4 minutes until wilted.",
+    "Cook the rice and serve with the curry."
+   ],
+   "tip": "Mathilda: keep hers mild and mash the squash a little finer if she's fussy about texture."
+  }
+ },
+ "2026-12-29": {
+  "meal": "Veggie pizza night",
+  "note": "J & L and the kids are coming over today — build-your-own pizzas are easy to scale up and fun for a bigger table of children. Count heads in the morning to know how many bases to get out.",
+  "kind": "veg",
+  "method": "oven",
+  "time": "15 min prep · 10-12 min cook",
+  "recipe": {
+   "ingredients": [
+    "8 ready-made pizza bases (more if there are extra guests)",
+    "10 tbsp passata or tomato pizza sauce",
+    "2 tsp dried oregano",
+    "400g mozzarella, grated or torn",
+    "Toppings: 2 peppers sliced, a tin of sweetcorn, cherry tomatoes halved, mushrooms, olives (for the grown-ups)",
+    "2 bags of salad and a cucumber, to serve"
+   ],
+   "serves": "4, plus extra for guests",
+   "steps": [
+    "Heat the oven to 220°C (200°C fan) with a couple of baking trays inside to heat up.",
+    "Spread the sauce thinly over each base and sprinkle with oregano.",
+    "Let everyone — kids included — add their own cheese and toppings.",
+    "Slide the pizzas onto the hot trays in batches and bake for 10-12 minutes until the cheese is bubbling and the edges are crisp.",
+    "Cut into slices and serve with the salad and cucumber."
+   ],
+   "tip": "Mathilda and any younger guests: give them a small base with just sauce, cheese and sweetcorn, cut into fingers once cooled a little."
+  }
+ },
+ "2026-12-30": {
+  "meal": "Reheat: Boxing Day's veggie lasagne with garlic bread",
+  "note": "Hockey Academy Night 6:15-7:45pm (The Lindum) — tonight's tea comes straight from Boxing Day's batch, ready for whoever's not driving and kept warm for the rest.",
+  "kind": "veg",
+  "method": "reheat",
+  "time": "5 min prep · 35 min",
+  "recipe": {
+   "ingredients": [
+    "Boxing Day's second lasagne (from the fridge)",
+    "1 garlic baguette",
+    "Salad leaves, to serve (optional)"
+   ],
+   "serves": "4",
+   "steps": [
+    "Heat the oven to 180°C (160°C fan). Cover the lasagne dish with foil and bake for 25 minutes.",
+    "Take off the foil and bake for a further 10 minutes until golden and piping hot all the way through in the centre.",
+    "Warm the garlic bread for the last 10 minutes.",
+    "Serve with salad if anyone wants it. Anyone back late from hockey can have theirs microwaved separately for 2-3 minutes."
+   ],
+   "tip": "Only reheat it once, and check the middle is piping hot before serving."
+  }
+ },
+ "2026-12-31": {
+  "meal": "Mediterranean baked cod with cherry tomatoes, olives & couscous",
+  "note": "New Year's Eve, nothing on for tea tonight — a slightly festive fish dish to see out the year.",
+  "kind": "fish",
+  "method": "oven",
+  "time": "10 min prep · 20 min cook",
+  "recipe": {
+   "ingredients": [
+    "4 cod fillets",
+    "300g cherry tomatoes, halved",
+    "Handful of pitted olives (for the grown-ups)",
+    "2 tbsp olive oil",
+    "1 tsp dried oregano",
+    "1 lemon",
+    "250g couscous",
+    "300ml hot vegetable stock"
+   ],
+   "serves": "4 (2 adults, 2 kids)",
+   "steps": [
+    "Heat the oven to 200°C (180°C fan). Put the cherry tomatoes and olives in an ovenproof dish, drizzle with 1 tbsp oil and the oregano.",
+    "Nestle the cod fillets among the tomatoes, season, and squeeze over half the lemon.",
+    "Bake for 15-18 minutes, until the fish flakes easily and the tomatoes have softened.",
+    "Meanwhile, put the couscous in a bowl, pour over the hot stock, cover and leave for 5 minutes, then fluff with a fork and stir in the rest of the oil.",
+    "Serve the cod and tomatoes over the couscous, with lemon wedges."
+   ],
+   "tip": "Mathilda: keep her portion olive-free and check carefully for bones. A little toast on the side if she's not keen on couscous."
   }
  }
 }
