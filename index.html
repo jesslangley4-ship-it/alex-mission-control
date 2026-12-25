@@ -783,8 +783,8 @@ var RecipeKit = (function(){
      so this is filled in by whoever refreshes the snapshot each night —
      null/empty means "nothing unusual, ordinary day". ---- */
   var SNAPSHOT = {
-    "updatedISO": "2026-12-24T06:08:27.259Z",
-    "forDate": "2026-12-24",
+    "updatedISO": "2026-12-25T06:07:55.769Z",
+    "forDate": "2026-12-25",
     "alexStatus": "leave",
     "alexToday": [],
     "alexTomorrow": [],
@@ -803,10 +803,15 @@ var RecipeKit = (function(){
             "title": "QEHS: Christmas holidays (school closed)",
             "loc": "",
             "allDay": true
+        },
+        {
+            "time": "09:15",
+            "title": "Francis - Hockey U10/U12 Open Session",
+            "loc": "The Lindum",
+            "allDay": false
         }
     ],
-    "mathildaToday": [],
-    "mathildaTomorrow": [
+    "mathildaToday": [
         {
             "time": "09:30",
             "title": "Gymnastics",
@@ -819,7 +824,8 @@ var RecipeKit = (function(){
             "loc": "Emmerson Pool Hire",
             "allDay": false
         }
-    ]
+    ],
+    "mathildaTomorrow": []
 };
 
   /* ---- Meal plan — mirror of the Tea Planner (the family's source of truth).
@@ -827,27 +833,6 @@ var RecipeKit = (function(){
          writes from the planner, recipes included.
          Any date not in this map shows "Nothing planned yet". ---- */
   var WEEK_MEAL_PLAN = {
-    "2026-12-23": {
-      "meal": "Reheat: Sunday's sweet potato & spinach dhal with rice",
-      "note": "Busy one — Jess's work meal 6-7pm clashes with Francis's Hockey Academy Night 6:15-7:45pm (The Lindum). Alex gets tea on from Sunday's batch while you're both out, kept warm for whoever's back last.",
-      "kind": "veg",
-      "method": "reheat",
-      "time": "5 min prep · 10 min",
-      "recipe": {
-        "ingredients": [
-          "4 portions of Sunday's dhal (from the fridge)",
-          "150g basmati rice, or 1 microwave rice pouch"
-        ],
-        "serves": "4",
-        "steps": [
-          "Tip the dhal into a pan with a splash of water.",
-          "Heat gently, stirring, until bubbling and piping hot all the way through (about 8-10 minutes). Or microwave in a covered bowl for 4-5 minutes, stirring halfway.",
-          "Cook the rice or heat the pouch while the dhal heats.",
-          "Serve straightaway."
-        ],
-        "tip": "Only reheat it once, and check it's piping hot all the way through before serving. Anyone back late from hockey can have theirs microwaved separately."
-      }
-    },
     "2026-12-24": {
       "meal": "Baked salmon & new potatoes",
       "note": "Christmas Eve — nothing else on, so a relaxed, familiar tea ahead of the big day tomorrow.",
